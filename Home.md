@@ -25,6 +25,7 @@ PCI ボードのドライバーを全て ROS 🌐 で実装する！
 | DA ボード | SIS バイアス | cpz340816.py | 逆井 | x |  |
 | DA ボード | LoATT 電流 | cpz340516.py | 逆井 | x |  |
 | Pulse Ctrl | モーター制御 | cpz7415v.py | 上田 | x |  |
+| DIO ボード | digitalI/O | cpz2702.py | 野田 | x |  |
 
 ## 開発メモ / 議事録 📓 
 まだ無い
