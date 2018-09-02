@@ -21,13 +21,13 @@ PCI ボードのドライバーを全て ROS 🌐 で実装する！
 ## 開発項目 / 責任者 👷 
 | 機器 | 用途 | スクリプト名 | 責任者 | 動作試験 | 備考 |
 | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| AD ボード | SIS モニター | cpz3177.py | 逆井 | o |  |
-| DA ボード | SIS バイアス | cpz340816.py | 逆井 | o |  |
-| DA ボード | LoATT 電流 | cpz340516.py | 逆井 | x |  |
-| Pulse Ctrl | モーター制御 | cpz7415v.py | 上田 | x |  |
-| DIO ボード | digitalI/O | cpz2724m.py | 野田 | x | 64ch |
-| DIO ボード | digitalI/O | cpz2702.py | 野田 | x | 64ch |
-| パルスカウンタ | Dome encoder | cpz6204.py | 野田 | x |  |
+| CPZ-3177 | SIS モニター | cpz3177.py | 逆井 | o | ch1, ch2 のみ |
+| CPZ-340816 | SIS バイアス | cpz340816.py | 逆井 | o | ch1, ch2 のみ |
+| CPZ-340516 | LoATT 電流 | cpz340516.py | 逆井 | x |  |
+| CPZ-7415V | モーター制御 | cpz7415v.py | 上田 | x |  |
+| CPZ-2724M | digitalI/O | cpz2724m.py | 野田 | x | 64ch |
+| CPZ-2702 | digitalI/O | cpz2702.py | 野田 | x | 64ch |
+| CPZ-6204 | Dome encoder | cpz6204.py | 野田 | x |  |
 
 
 
