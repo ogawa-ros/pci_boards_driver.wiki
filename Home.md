@@ -28,6 +28,8 @@ PCI ボードのドライバーを全て ROS 🌐 で実装する！
 | CPZ-2724M | digitalI/O | cpz2724m.py | 野田 | x | 64ch |
 | CPZ-2702 | digitalI/O | cpz2702.py | 野田 | x | 64ch |
 | CPZ-6204 | Dome encoder | cpz6204.py | 野田 | x |  |
+| CPZ-7204 | M4 | cpz7204.py | 野田 | x | 10/16 add |
+
 
 
 
